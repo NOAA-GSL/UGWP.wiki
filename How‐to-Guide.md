@@ -1,1 +1,0 @@
-NOTE: In the documentation below, the string xxxx is a wildcard place holder for the designation of your mesh, e.g., x1.10242 for the 240km uniform global mesh, or hrrrv5_mpas for a regional mesh.
